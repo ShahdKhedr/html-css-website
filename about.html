@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جامعة مدينة السادات</title>
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+
+    <style>
+        body {
+            font-family: "Tajawal", sans-serif;
+            background: #f7f7f7;
+        }
+
+        /* Hero */
+        .hero-section {
+            background: url('https://fcai.helwan.edu.eg/assets/images/bg/3.jpg') center/cover no-repeat;
+            padding: 140px 0;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+
+        .hero-section::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0,0,0,0.6);
+        }
+
+        .hero-section h1 {
+            position: relative;
+            z-index: 2;
+            font-size: 55px;
+            font-weight: 800;
+        }
+
+        .info-card {
+            transition: 0.3s;
+            border-radius: 15px;
+            height: 100%;
+        }
+
+        .info-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+        }
+
+        .section-title {
+            font-size: 30px;
+            font-weight: 700;
+            margin-bottom: 25px;
+            color: #0d6efd;
+            text-align: center;
+        }
+
+        .about-img {
+            width: 100%;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+        }
+
+        /*統 الخط المستخدم في كل البراجرافات*/
+        .about-text {
+            font-size: 1.1rem;
+            color: #555;
+            line-height: 1.9;
+            font-family: "Tajawal", sans-serif;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm py-3">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">كلية الحاسبات والذكاء الاصطناعي</a>
+        </div>
+    </nav>
+
+    <!-- =========================
+         الكروت الجديدة (يمين/شمال) 
+         ========================= -->
+    <div class="container my-5">
+
+        <!-- 1 يمين -->
+        <div class="row justify-content-end mb-4">
+            <div class="col-lg-9 col-12">
+                <div class="bg-white shadow-sm p-4 info-card">
+                    <img src="https://img.freepik.com/premium-vector/organization-structure-chart-template_23-2148938688.jpg?w=400" class="img-fluid">
+                    <h5 class="mt-3 fw-bold">الهيكل التنظيمي</h5>
+                    <p class="about-text">
+                        يضم الهيكل: عميد الكلية – وكلاء – رؤساء الأقسام – الإدارات – وحدات الدعم – شؤون الطلاب – مكتب العلاقات الدولية – وحدة ضمان الجودة.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2 شمال -->
+        <div class="row justify-content-start mb-4">
+            <div class="col-lg-9 col-12">
+                <div class="bg-white shadow-sm p-4 info-card">
+                    <img src="https://img.freepik.com/free-vector/business-target-strategic-goals_107791-15071.jpg?w=400" class="img-fluid">
+                    <h5 class="mt-3 fw-bold">الرؤية</h5>
+                    <p class="about-text">
+                        تسعى الكلية إلى التفوق في المجالات العلمية والعملية والبحثية في علوم الحاسب والذكاء الاصطناعي…
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3 يمين -->
+        <div class="row justify-content-end mb-4">
+            <div class="col-lg-9 col-12">
+                <div class="bg-white shadow-sm p-4 info-card">
+                    <img src="https://img.freepik.com/premium-vector/mission-vision-values-concept-with-icons_116137-5068.jpg?w=400" class="img-fluid">
+                    <h5 class="mt-3 fw-bold">الرسالة</h5>
+                    <p class="about-text">
+                        تقديم تعليم أكاديمي متميز يجمع بين الجانب النظري والعملي وتعزيز قدرات الطلاب على الابتكار…
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 4 شمال -->
+        <div class="row justify-content-start mb-4">
+            <div class="col-lg-9 col-12">
+                <div class="bg-white shadow-sm p-4 info-card">
+                    <img src="https://img.freepik.com/free-vector/quality-assurance-concept-illustration_114360-727.jpg?w=400" class="img-fluid">
+                    <h5 class="mt-3 fw-bold">نقاط التميز</h5>
+                    <p class="about-text">
+                        التميز – الابتكار – النزاهة – التعاون – خدمة المجتمع.<br>التميز: السعي لتحقيق أعلى جودة في التعليم والبحث العلمي.<br> الابتكار: دعم الإبداع والتفكير خارج الصندوق في الحلول التقنية.<br> النزاهة: الالتزام بالأخلاقيات المهنية والأكاديمية.<br> التعاون: تشجيع العمل الجماعي بين الطلاب وأعضاء هيئة التدريس.<br> خدمة المجتمع: توظيف المعرفة لخدمة المجتمع المصري وتنميته.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- نبذة تاريخية -->
+    <div class="container my-5">
+        <h2 class="section-title">نبذة تاريخية</h2>
+
+        <img src="https://fcai.helwan.edu.eg/assets/images/gallery/college.jpg" class="about-img">
+
+        <p class="about-text text-center mx-auto" style="max-width: 900px;">تأسست كلية الحاسبات والذكاء الاصطناعي كأحد الصروح التعليمية الرائدة في جامعة مدينة السادات، بهدف إعداد خريجين متميزين قادرين على مواجهة تحديات سوق العمل في مجالات البرمجة، الذكاء الاصطناعي، البيانات، والأمن السيبراني. تمتلك الكلية معامل متقدمة، أعضاء هيئة تدريس ذوي خبرة، وشراكات محلية ودولية. </p>
+    </div>
+
+    <!-- رؤية -->
+    <div class="container my-5 text-center">
+        <h2 class="section-title">الرؤية</h2>
+
+        <p class="about-text mx-auto" style="max-width: 900px;">تسعى الكلية إلى التفوق في المجالات العلمية والعملية والبحثية في علوم الحاسب والذكاء الاصطناعي على المستويين المحلي والإقليمي، مع إعداد خريجين قادرين على الإبداع والمنافسة في المستقبل الرقمي.<br> وأن تكون الكلية مؤسسة تعليمية وبحثية رائدة إقليمياً وعالمياً في علوم الحاسب والذكاء الاصطناعي.</p>
+    </div>
+
+    <!-- رسالة -->
+    <div class="container my-5 text-center">
+        <h2 class="section-title">الرسالة</h2>
+
+        <img src="https://img.freepik.com/free-photo/business-leadership-vision-concept_23-2150106872.jpg?w=900" class="about-img">
+
+        <p class="about-text mx-auto" style="max-width: 900px;">تقديم تعليم أكاديمي متميز يجمع بين الجانب النظري والعملي في مجالات الحاسبات والمعلومات، وتعزيز قدرات الطلاب على الابتكار، ودعم البحث العلمي، والمساهمة في تطوير المجتمع من خلال توفير حلول تقنية متقدمة. ،وتقديم تعليم أكاديمي متميز، تعزيز البحث  وبناء جيل قادر على الابتكار والتطوير في مجالات التكنولوجيا الحديثة.</p>
+    </div>
+
+    <!-- نقاط التميز -->
+    <div class="container my-5">
+        <h2 class="section-title">نقاط التميز</h2>
+
+        <div class="row g-4 text-center">
+            <div class="col-md-4 col-12">
+                <div class="p-4 bg-white shadow info-card">
+                    <h5 class="fw-bold">✔ معامل حديثة</h5>
+                    <p class="about-text">تجهيزات كاملة وبرامج متقدمة للتدريب العملي.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-12">
+                <div class="p-4 bg-white shadow info-card">
+                    <h5 class="fw-bold">✔ مناهج متطورة</h5>
+                    <p class="about-text">برامج دراسية حديثة تواكب سوق العمل.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-12">
+                <div class="p-4 bg-white shadow info-card">
+                    <h5 class="fw-bold">✔ شراكات قوية</h5>
+                    <p class="about-text">تعاون مع شركات تكنولوجيا عالمية.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- الهيكل التنظيمي -->
+    <div class="container my-5">
+        <h2 class="section-title">الهيكل التنظيمي</h2>
+
+        <p class="about-text text-center mx-auto" style="max-width: 900px;">
+            يضم الهيكل: عميد الكلية – وكلاء – رؤساء الأقسام – الإدارات – وحدات الدعم – شؤون الطلاب – مكتب العلاقات الدولية – وحدة ضمان الجودة.
+        </p>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-3 mt-5">
+        <p class="mb-1">كلية الحاسبات والذكاء الاصطناعي – جامعة مدينة السادات</p>
+        <p class="small mb-0">© 2024 جميع الحقوق محفوظة</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
